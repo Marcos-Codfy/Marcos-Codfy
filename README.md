@@ -28,7 +28,3 @@ Estudante de Engenharia de Software focado em desenvolvimento mobile (Flutter) e
 
 - E-mail: vinicius.codfy@gmail.com
 - LinkedIn: [linkedin.com/in/marcos-vinicius-muniz-arruda](https://www.linkedin.com/in/marcos-vinicius-muniz-arruda)
-
-## Estatísticas do GitHub
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Marcos-Codfy&show_icons=true&theme=default&hide_border=true&count_private=false)
